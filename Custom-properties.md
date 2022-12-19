@@ -22,3 +22,16 @@
   --wit: #FFF;
 }
 ```css
+
+# Media Queries
+
+```css
+@media screen and (max-width: 850px)
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 1em 0;
+  }
+
+}
+```css
