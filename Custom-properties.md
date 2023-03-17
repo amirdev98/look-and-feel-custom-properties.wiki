@@ -1,5 +1,5 @@
-Om de kleuren van de styleguide snel aan te passen heb ik custom properties toe gepas,
-hier kunt u mijn ,code in de samenwerking omgeving vinden:
+Om de kleuren van de styleguide snel aan te passen heb ik custom properties toe gepast,
+hier kunt u mijn code in de samenwerking omgeving vinden:
 https://github.com/Stefan-Espant/look-and-feel-living-styleguide/blame/main/links.css#L2-L16
 
 Ik heb ze in deze elementen gebriukt:
