@@ -1,35 +1,13 @@
-# DRY
- Het css bestand is volgens het principe 'Dry' en nu erg overzichtelijk zonder terugkomende elementen. 
-```css
-:root {
-  --charcoal: #282a35;
-  --light-green: #d9eee1;
-  --light-rose: #f3ecea;
-  --light-blue: #96d4d4;
-  --magenta-donker: #B9005F;
-  --magenata-licht: #E30059;
-  --body-color: #eeeeee;
-  --magenata-licht: #E30059;
-  --licht-grijs: #DDDDDD;
-  --turkoois: #25AE93;
-  --grijs: #444444;
-  --cyaan: #46BECD;
-  --blauw: #606EB3;
-  --bruin: #6A4955;
-  --zand: #C9B5B2;
-  --geel: #FFD05F;
-  --zwart: #000;
-  --wit: #FFF;
-}
-# Media Queries
+Om de kleuren van de styleguide snel aan te passen heb ik custom properties toe gepas,
+hier kunt u mijn ,code in de samenwerking omgeving vinden:
+https://github.com/Stefan-Espant/look-and-feel-living-styleguide/blame/main/links.css#L2-L16
 
+Ik heb ze in deze elementen gebriukt:
 
-@media screen and (max-width: 850px)
-  nav {
-    flex-direction: column;
-    height: auto;
-    padding: 1em 0;
-  }
+https://github.com/Stefan-Espant/look-and-feel-living-styleguide/blame/main/links.css#L30-L33
 
-}
-css```
+https://github.com/Stefan-Espant/look-and-feel-living-styleguide/blame/main/links.css#L39-L43
+
+https://github.com/Stefan-Espant/look-and-feel-living-styleguide/blame/main/links.css#L45-L49
+
+https://github.com/Stefan-Espant/look-and-feel-living-styleguide/blame/main/links.css#L52-L54
